@@ -107,6 +107,12 @@ export default function Home() {
                 >
                   ค้นหา Creator
                 </a>
+                <a
+                  href="/donate"
+                  className="bg-gray-800 hover:bg-gray-700 px-8 py-4 rounded-full font-medium text-lg border-2 border-gray-700 text-center"
+                >
+                  สนับสนุน ME PROMPT TECHNOLOGY
+                </a>
               </div>
             </div>
 
