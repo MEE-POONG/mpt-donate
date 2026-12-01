@@ -38,3 +38,9 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/pages/building-your-application/deploying) for more details.
+
+## การชำระเงินผ่าน Me-Coin
+
+หน้า `/donate` รับเงินสนับสนุนให้ ME PROMPT TECHNOLOGY ผ่าน Me-Coin Checkout ตั้งค่าตาม `.env.example` และเก็บ credential ของ service `MPT_DONATE` ฝั่ง server โดยใช้ scopes `service:read`, `payments:create` และ `payments:read` เท่านั้น
+
+ใน ME Resource ใช้ Dockerfile, health path `/api/health` และ `ME_RESOURCE_PERSISTENT_DATA=true` เพื่อเก็บอ้างอิงรายการบน `/app/data` เปิด Sandbox บน deployment ทดสอบด้วย `DONATIONS_ENABLED=true` และเก็บฐานข้อมูลกับ credential แยกจาก Live
